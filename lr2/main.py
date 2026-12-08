@@ -57,7 +57,7 @@ class CurrencyConverter(QMainWindow):
         form.addRow("Евро (EUR):", self.eur_input)
 
         rates_label = QLabel(
-            "Учебные фиксированные курсы: "
+            "Курсы: "
             f"1 USD = {CurrencyModel.RUB_PER_USD:g} RUB; "
             f"1 EUR = {CurrencyModel.RUB_PER_EUR:g} RUB"
         )
